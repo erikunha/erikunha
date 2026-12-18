@@ -1,19 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="450" viewBox="0 0 1800 450" role="img" aria-labelledby="title description">
-<title id="title">Erik Cunha, Full-Stack Engineer · AI Engineer</title>
+<title id="title">Erik Cunha, Senior Software Engineer · AI Engineer</title>
 <desc id="description">Green terminal banner with aligned text columns.</desc>
 <rect width="1800" height="450" fill="#020704"/>
-<g transform="translate(189 8.5)" font-family="Courier New,Consolas,DejaVu Sans Mono,monospace" font-size="28" font-weight="600">
+<g transform="translate(242 36)" font-family="Courier New,Consolas,DejaVu Sans Mono,monospace" font-size="28" font-weight="600">
 <text x="90" y="72" fill="#58b773" font-size="26">$ erik@portfolio:~ · brazil / global remote</text>
-<text x="90" y="131" fill="#00ff41" font-size="45" font-weight="700">erik cunha · full-stack engineer · ai engineer</text>
+<text x="90" y="131" fill="#00ff41" font-size="45" font-weight="700">erik cunha · senior software engineer · ai engineer</text>
 <text x="90" y="198" fill="#7ebf8d">&gt; stack:</text>
-<text x="280" y="198" fill="#00ff41">react · next.js · angular · typescript · node.js · python</text>
-<text x="90" y="238" fill="#7ebf8d">&gt; data:</text>
-<text x="280" y="238" fill="#00ff41">postgresql · mongodb</text>
-<text x="90" y="278" fill="#7ebf8d">&gt; ai:</text>
-<text x="280" y="278" fill="#00ff41">llm systems · evals · rag · langgraph · langchain · agents</text>
+<text x="280" y="198" fill="#00ff41">python · typescript · node.js · react.js · next.js · aws</text>
+<text x="90" y="238" fill="#7ebf8d">&gt; ai:</text>
+<text x="280" y="238" fill="#00ff41">llm systems · evals · agents · rag · guardrails · mcp</text>
+<text x="90" y="278" fill="#7ebf8d">&gt; evals:</text>
+<text x="280" y="278" fill="#00ff41">94/98 correct · 16/16 jailbreaks refused (erikunha.dev)</text>
 <text x="90" y="318" fill="#7ebf8d">&gt; impact:</text>
-<text x="280" y="318" fill="#00ff41">-52% tti · -32% load · -33% js / -98% css · 40s→&lt;1s api</text>
-<text x="90" y="374" fill="#7ebf8d">$ contact:</text>
-<text x="280" y="374" fill="#00ff41">erikunha.dev · github.com/erikunha · in/erikunha</text>
-<rect x="1096.4" y="351" width="14" height="27" fill="#00ff41"/>
+<text x="280" y="318" fill="#00ff41">+10% conversion · -32% load · -52% tti · api 40s→&lt;2s</text>
+<rect x="1162" y="295" width="14" height="27" fill="#00ff41"/>
 </g></svg>
