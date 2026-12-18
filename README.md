@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/27a8138a1e61dad946f8c82973de82e84bfce861/banner.svg" alt="Erik Cunha, Full-Stack Engineer · AI Engineer | LLM Systems, Agents, Evals, Guardrails, RAG, MCP" width="100%" />
+  <img src="https://raw.githubusercontent.com/erikunha/erikunha/0d73cff99e67b5c1d6d9b5c77c7e519fccc1cf3a/banner.svg" alt="Erik Cunha, Senior Software Engineer · AI Engineer | LLM Systems, Evals, Agents, RAG, Guardrails, MCP" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/4f58d72295c28d3df33a3608553fdcf677683c07/typing.svg" alt="Full-Stack Engineer · AI Engineer · AI Product Engineer. Python, TypeScript, Node.js, React, Next.js, Angular and AI tools." width="100%" />
+  <img src="https://raw.githubusercontent.com/erikunha/erikunha/0d73cff99e67b5c1d6d9b5c77c7e519fccc1cf3a/typing.svg" alt="Senior Software Engineer · AI Engineer. LLM systems, evals, agents, RAG, MCP. Python, TypeScript, Node.js, React.js, Next.js, AWS." width="100%" />
 </p>
 
 <p align="center">
@@ -100,6 +100,9 @@
     <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=00ff41" />
     <img alt="LangChain" src="https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=00ff41" />
     <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=00ff41" />
+    <img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-000000?style=flat-square&logo=langchain&logoColor=00ff41" />
+    <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-000000?style=flat-square&logo=pydantic&logoColor=00ff41" />
+    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=00ff41" />
     <img alt="Model Context Protocol" src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=00ff41" />
     <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-000000?style=flat-square&logo=claudecode&logoColor=00ff41" />
     <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=00ff41" />
@@ -181,14 +184,6 @@
   </p>
 
   <p><i>Note: Top languages is only a metric of the languages my public code consists of and does not reflect experience or skill level.</i></p>
-
-  <h3>📈 Activity Graph</h3>
-
-  <p align="center">
-    <a href="https://github.com/erikunha">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=erikunha&bg_color=000000&color=00ff41&line=4ade80&point=00ff41&area=true&area_color=00ff4133&hide_border=true" alt="Erik Cunha's Activity Graph" />
-    </a>
-  </p>
 
   <h3>⚡ Recent GitHub Activity</h3>
 
