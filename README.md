@@ -187,11 +187,11 @@
   <h3>⚡ Recent GitHub Activity</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#561](https://github.com/erikunha/portfolio/pull/561) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-2. 💪 Opened PR [#561](https://github.com/erikunha/portfolio/pull/561) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-3. 💪 Opened PR [#35](https://github.com/erikunha/ledgerlens/pull/35) in [erikunha/ledgerlens](https://github.com/erikunha/ledgerlens)
-4. ❌ Closed PR [#24](https://github.com/erikunha/ledgerlens/pull/24) in [erikunha/ledgerlens](https://github.com/erikunha/ledgerlens)
-5. 🎉 Merged PR [#34](https://github.com/erikunha/ledgerlens/pull/34) in [erikunha/ledgerlens](https://github.com/erikunha/ledgerlens)
+1. 💪 Opened PR [#562](https://github.com/erikunha/portfolio/pull/562) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+2. 🎉 Merged PR [#561](https://github.com/erikunha/portfolio/pull/561) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+3. 💪 Opened PR [#561](https://github.com/erikunha/portfolio/pull/561) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+4. 💪 Opened PR [#35](https://github.com/erikunha/ledgerlens/pull/35) in [erikunha/ledgerlens](https://github.com/erikunha/ledgerlens)
+5. ❌ Closed PR [#24](https://github.com/erikunha/ledgerlens/pull/24) in [erikunha/ledgerlens](https://github.com/erikunha/ledgerlens)
 <!--END_SECTION:activity-->
 
 </details>
