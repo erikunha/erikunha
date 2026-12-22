@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/0d73cff99e67b5c1d6d9b5c77c7e519fccc1cf3a/banner.svg" alt="Erik Cunha, Senior Software Engineer · AI Engineer | LLM Systems, Evals, Agents, RAG, Guardrails, MCP" width="100%" />
+  <img src="https://raw.githubusercontent.com/erikunha/erikunha/2f4e3e52d2effdec6733fd30ad9fe84071f952c3/banner.svg" alt="Erik Cunha, AI Applied Engineer | LLM Systems, Evals, Agents, RAG, Guardrails, MCP" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/0d73cff99e67b5c1d6d9b5c77c7e519fccc1cf3a/typing.svg" alt="Senior Software Engineer · AI Engineer. LLM systems, evals, agents, RAG, MCP. Python, TypeScript, Node.js, React.js, Next.js, AWS." width="100%" />
+  <img src="https://raw.githubusercontent.com/erikunha/erikunha/2f4e3e52d2effdec6733fd30ad9fe84071f952c3/typing.svg" alt="AI Applied Engineer. LLM systems, evals, agents, RAG, MCP. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
 </p>
 
 <p align="center">
@@ -102,7 +102,6 @@
     <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=00ff41" />
     <img alt="LangSmith" src="https://img.shields.io/badge/LangSmith-000000?style=flat-square&logo=langchain&logoColor=00ff41" />
     <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-000000?style=flat-square&logo=pydantic&logoColor=00ff41" />
-    <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=00ff41" />
     <img alt="Model Context Protocol" src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=00ff41" />
     <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-000000?style=flat-square&logo=claudecode&logoColor=00ff41" />
     <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=00ff41" />
