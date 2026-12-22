@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/2f4e3e52d2effdec6733fd30ad9fe84071f952c3/typing.svg" alt="AI Applied Engineer. LLM systems, evals, agents, RAG, MCP. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
+  <img src="https://raw.githubusercontent.com/erikunha/erikunha/6455bec66d076583ad3d26499b11709008b31295/typing.svg" alt="AI Applied Engineer. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
 </p>
 
 <p align="center">
