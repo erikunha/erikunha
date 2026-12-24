@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erikunha/erikunha/2f4e3e52d2effdec6733fd30ad9fe84071f952c3/banner.svg" alt="Erik Cunha, AI Applied Engineer | LLM Systems, Evals, Agents, RAG, Guardrails, MCP" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./banner-button-light.png" />
+    <img src="./banner-button-dark.png" alt="Erik Cunha, AI Engineer. It's just a button. Behind it: state, request, auth, queue, database." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
