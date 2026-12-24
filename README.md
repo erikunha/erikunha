@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./typing.svg" alt="AI Engineer. LangGraph, LangSmith, RAG, FAISS, Embeddings, Evals, A/B. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
+  <img src="./typing.svg" alt="AI Engineer. Agents, Multi-agent, LangGraph, LangSmith, MCP. RAG, Embeddings, pgvector, FAISS, Hybrid Search, Reranking. Evals, LLM-as-Judge, Guardrails. Python, TypeScript, Node.js, React.js, Next.js, Angular. AWS, PostgreSQL, MongoDB, Redis, Docker." width="100%" />
 </p>
 
 <p align="center">
