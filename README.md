@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./typing.svg" alt="AI Engineer. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
+  <img src="./typing.svg" alt="AI Engineer. LangGraph, LangSmith, RAG, FAISS, Embeddings, Evals, A/B. Python, TypeScript, Node.js, React.js, Next.js, Angular, MongoDB, AWS." width="100%" />
 </p>
 
 <p align="center">
