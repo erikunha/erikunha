@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./banner-button-light.png" />
-    <img src="./banner-button-dark.png" alt="Erik Cunha, AI Engineer. It's just a button. Behind it: state, request, auth, queue, database." width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-button-light.webp" />
+    <img src="./banner-button-dark.webp" alt="Erik Cunha, AI Engineer. It's just a button. Behind it: state, request, auth, queue, database." width="100%" />
   </picture>
 </p>
 
