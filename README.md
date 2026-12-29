@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="./banner-button-light.webp" />
-    <img src="./banner-button-dark.webp" alt="Erik Cunha, AI Engineer. It's just a button. Behind it: state, request, auth, queue, database." width="100%" />
+    <img src="./banner-button-dark.webp" alt="Erik Cunha, Full Stack Engineer. It's just a button. Behind it: state, request, auth, queue, database." width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="./typing.svg" alt="AI Engineer. LangGraph, LangSmith, MCP, Evals, LLM-as-Judge, Guardrails. RAG, Embeddings, pgvector, FAISS, Hybrid Search, Reranking. Python, TypeScript, Node.js, React.js, Next.js, Angular. AWS, PostgreSQL, MongoDB, Redis, Docker." width="100%" />
+  <img src="./typing.svg" alt="Full Stack Engineer. LangGraph, LangSmith, MCP, Evals, LLM-as-Judge, Guardrails. RAG, Embeddings, pgvector, FAISS, Hybrid Search, Reranking. Python, TypeScript, Node.js, React.js, Next.js, Angular. AWS, PostgreSQL, MongoDB, Redis, Docker." width="100%" />
 </p>
 
 <p align="center">
