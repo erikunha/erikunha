@@ -190,11 +190,11 @@
   <h3>⚡ Recent GitHub Activity</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#669](https://github.com/erikunha/portfolio/pull/669) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-2. 💪 Opened PR [#669](https://github.com/erikunha/portfolio/pull/669) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-3. 💪 Opened PR [#668](https://github.com/erikunha/portfolio/pull/668) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-4. 🎉 Merged PR [#667](https://github.com/erikunha/portfolio/pull/667) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
-5. 🎉 Merged PR [#666](https://github.com/erikunha/portfolio/pull/666) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+1. 🎉 Merged PR [#672](https://github.com/erikunha/portfolio/pull/672) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+2. 💪 Opened PR [#672](https://github.com/erikunha/portfolio/pull/672) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+3. 🎉 Merged PR [#671](https://github.com/erikunha/portfolio/pull/671) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+4. 💪 Opened PR [#671](https://github.com/erikunha/portfolio/pull/671) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
+5. 🎉 Merged PR [#670](https://github.com/erikunha/portfolio/pull/670) in [erikunha/portfolio](https://github.com/erikunha/portfolio)
 <!--END_SECTION:activity-->
 
 </details>
